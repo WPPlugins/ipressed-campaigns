@@ -1,0 +1,20 @@
+<svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 133 38"
+        
+        role="img"
+      >
+        <circle cx="6.5" cy="6.5" r="5.4" fill="#ef3124" />
+        <rect x="1.8" y="14.2" width="8.8" height="19.3" rx="1.2" fill="#ffffff" />
+        <text
+          x="13.2"
+          y="33"
+          fill="#ffffff"
+          font-family="Avenir Next, Segoe UI, Helvetica Neue, Arial, sans-serif"
+          font-size="28"
+          font-weight="900"
+          letter-spacing="-1.8"
+        >
+          PRESSED
+        </text>
+      </svg>

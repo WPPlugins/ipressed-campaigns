@@ -1,0 +1,13 @@
+# Bundled third-party code
+
+## qrcode-generator
+
+- Author: Kazuhiko Arase
+- Project: https://github.com/kazuhikoarase/qrcode-generator
+- Source file: https://raw.githubusercontent.com/kazuhikoarase/qrcode-generator/master/js/dist/qrcode.js
+- Retrieved: 2026-12-05
+- Bundled file: `assets/vendor/qrcode.js`
+- SHA-256: `79ec86f82856005b1c887905cfccfcfbec3821ca61c7fd5a952faa5f778f791c`
+- Licence: MIT, reproduced in `assets/vendor/LICENSE-qrcode.txt` and the source header.
+
+This source is bundled unchanged. The plugin does not fetch it at runtime.

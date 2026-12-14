@@ -1,0 +1,730 @@
+# Copyright (C) 2026 iPressed Web
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-06T11:49:25+00:00\n"
+"Project-Id-Version: iPressed Campaigns 1.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ipressed-campaigns\n"
+"X-Domain: ipressed-campaigns\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: ipressed-campaigns.php:3
+#: includes/Admin.php:16
+msgid "iPressed Campaigns"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ipressed-campaigns.php:8
+msgid "https://web.ipressed.co.uk/campaigns/"
+msgstr ""
+
+#. Description of the plugin
+#: ipressed-campaigns.php:4
+msgid "Simple campaign tracking links, local QR codes and branded redirects."
+msgstr ""
+
+#. Author of the plugin
+#: ipressed-campaigns.php:10
+msgid "iPressed Web"
+msgstr ""
+
+#. Author URI of the plugin
+#: ipressed-campaigns.php:9
+msgid "https://web.ipressed.co.uk/"
+msgstr ""
+
+#: includes/Admin.php:13
+msgid "You do not have permission to manage campaigns."
+msgstr ""
+
+#: includes/Admin.php:17
+#: includes/Admin.php:214
+#: includes/Plugin.php:38
+msgid "Generate Link"
+msgstr ""
+
+#: includes/Admin.php:18
+msgid "Saved Campaigns"
+msgstr ""
+
+#: includes/Admin.php:19
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "The request could not be completed. Please try again."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Link copied."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Select and copy the link manually."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Campaign saved."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Saving…"
+msgstr ""
+
+#: includes/Admin.php:28
+#: includes/Admin.php:180
+msgid "Save campaign"
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Save changes"
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Working…"
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Delete this campaign and its click history? This cannot be undone."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Select a destination"
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "No published pages, posts or products found."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "This URL is too long for a QR code. Save it with a branded short link and try again."
+msgstr ""
+
+#: includes/Admin.php:28
+#: includes/Admin.php:241
+msgid "Download QR code"
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Your form has changed. Generate the link again before saving."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Saved and enabled. This short link is ready to share."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "This short link is disabled. Enable it before sharing or printing."
+msgstr ""
+
+#: includes/Admin.php:28
+msgid "Save this campaign before using the short URL or printing its QR code."
+msgstr ""
+
+#: includes/Admin.php:59
+#: includes/Admin.php:92
+msgid "Use a POST request."
+msgstr ""
+
+#: includes/Admin.php:73
+#: includes/Admin.php:117
+msgid "Unknown operation."
+msgstr ""
+
+#: includes/Admin.php:77
+#: includes/Store.php:72
+msgid "This campaign no longer exists."
+msgstr ""
+
+#: includes/Admin.php:80
+msgid "That slug is already in use. Choose another or use Suggest."
+msgstr ""
+
+#: includes/Admin.php:108
+#: includes/Admin.php:160
+msgid "Campaign not found."
+msgstr ""
+
+#: includes/Admin.php:142
+msgid "iPressed Campaigns · Developed by iPressed: Web"
+msgstr ""
+
+#: includes/Admin.php:143
+msgid "By iPressed Web"
+msgstr ""
+
+#: includes/Admin.php:143
+msgid "User guide & support"
+msgstr ""
+
+#: includes/Admin.php:143
+msgid "Website design & hosting"
+msgstr ""
+
+#: includes/Admin.php:145
+msgid "Changes saved."
+msgstr ""
+
+#: includes/Admin.php:147
+msgid "A separate copy has been saved. Adjust its channel or design below. It shares the original campaign identifier; its clicks start at zero."
+msgstr ""
+
+#: includes/Admin.php:162
+msgid "Edit campaign link"
+msgstr ""
+
+#: includes/Admin.php:162
+msgid "Generate a tracking link"
+msgstr ""
+
+#: includes/Admin.php:163
+msgid "Choose where visitors should land and how you will share the link. Use the same campaign name for all channels in one promotion."
+msgstr ""
+
+#: includes/Admin.php:164
+msgid "Search website content"
+msgstr ""
+
+#: includes/Admin.php:164
+msgid "Search published pages, posts and WooCommerce products, then choose a result. You can also enter a website URL below."
+msgstr ""
+
+#: includes/Admin.php:165
+msgid "Find destination"
+msgstr ""
+
+#: includes/Admin.php:165
+msgid "Search results"
+msgstr ""
+
+#: includes/Admin.php:166
+#: includes/Admin.php:219
+msgid "Destination page"
+msgstr ""
+
+#: includes/Admin.php:166
+msgid "A full URL on this website. Existing query parameters and page anchors are kept."
+msgstr ""
+
+#: includes/Admin.php:167
+#: includes/Admin.php:219
+msgid "Campaign name"
+msgstr ""
+
+#: includes/Admin.php:167
+msgid "For example: December Open Day. Matching names group your tracking links together in analytics."
+msgstr ""
+
+#: includes/Admin.php:168
+#: includes/Admin.php:214
+#: includes/Admin.php:219
+msgid "Marketing channel"
+msgstr ""
+
+#: includes/Admin.php:170
+#: includes/Admin.php:219
+msgid "Promotion type"
+msgstr ""
+
+#: includes/Admin.php:173
+msgid "Content description (optional)"
+msgstr ""
+
+#: includes/Admin.php:173
+msgid "For example: blue poster or morning video. Use this to compare designs within a campaign."
+msgstr ""
+
+#: includes/Admin.php:174
+msgid "Campaign notes (optional)"
+msgstr ""
+
+#: includes/Admin.php:174
+msgid "Internal notes. These are never included in your link or QR code."
+msgstr ""
+
+#: includes/Admin.php:175
+msgid "Optional branded short link"
+msgstr ""
+
+#: includes/Admin.php:175
+msgid "Leave the slug empty for a direct tracking link. A short link starts working after you save the campaign."
+msgstr ""
+
+#: includes/Admin.php:176
+msgid "Short-link slug"
+msgstr ""
+
+#: includes/Admin.php:176
+msgid "For example: december-facebook. Keep this unchanged when editing a published link."
+msgstr ""
+
+#: includes/Admin.php:177
+msgid "Suggest a unique slug"
+msgstr ""
+
+#: includes/Admin.php:177
+msgid "Enable branded short link"
+msgstr ""
+
+#: includes/Admin.php:177
+msgid "Advanced options"
+msgstr ""
+
+#: includes/Admin.php:177
+msgid "Values are assigned automatically. Enter an override only if you need a specific analytics value. Leave blank to use the automatic value."
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Generate Tracking Link"
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Enable JavaScript to generate, save and download campaign links."
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Your tracking link"
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Complete tracking URL"
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Copy link"
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Open link"
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "Branded short URL"
+msgstr ""
+
+#: includes/Admin.php:180
+#: includes/Admin.php:226
+msgid "Copy short link"
+msgstr ""
+
+#: includes/Admin.php:180
+msgid "QR codes use the short URL when present. Save and enable the short link before printing. Test a scan before a print run."
+msgstr ""
+
+#: includes/Admin.php:189
+#: includes/Admin.php:219
+msgid "Redirect clicks"
+msgstr ""
+
+#: includes/Admin.php:190
+msgid "Total"
+msgstr ""
+
+#: includes/Admin.php:190
+msgid "Today"
+msgstr ""
+
+#: includes/Admin.php:190
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/Admin.php:190
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/Admin.php:192
+msgid "Redirect clicks are not necessarily unique visitors. Direct tracking links are measured by your analytics platform. No IP addresses, cookies or browser fingerprints are stored by this plugin."
+msgstr ""
+
+#: includes/Admin.php:192
+msgid "Daily totals use the website timezone and the configured retention period. Lifetime totals are kept until the campaign is deleted. Shorter retention can make the 7-day or 30-day totals incomplete."
+msgstr ""
+
+#: includes/Admin.php:192
+msgid "Daily click history"
+msgstr ""
+
+#: includes/Admin.php:192
+msgid "Date"
+msgstr ""
+
+#: includes/Admin.php:192
+msgid "Clicks"
+msgstr ""
+
+#: includes/Admin.php:195
+msgid "No redirect clicks recorded yet."
+msgstr ""
+
+#: includes/Admin.php:213
+msgid "Saved campaigns"
+msgstr ""
+
+#: includes/Admin.php:214
+msgid "Each row is a tracking link. Links sharing a campaign identifier belong to the same campaign. Duplicate a row to add another channel or design."
+msgstr ""
+
+#: includes/Admin.php:214
+msgid "Search campaigns"
+msgstr ""
+
+#: includes/Admin.php:214
+msgid "All channels"
+msgstr ""
+
+#: includes/Admin.php:216
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin.php:218
+msgid "Export filtered campaigns as CSV"
+msgstr ""
+
+#: includes/Admin.php:219
+msgid "Date created"
+msgstr ""
+
+#: includes/Admin.php:219
+msgid "Short URL"
+msgstr ""
+
+#: includes/Admin.php:219
+msgid "Status"
+msgstr ""
+
+#: includes/Admin.php:219
+msgid "Actions"
+msgstr ""
+
+#: includes/Admin.php:225
+msgid "Enabled"
+msgstr ""
+
+#: includes/Admin.php:225
+msgid "Disabled"
+msgstr ""
+
+#: includes/Admin.php:225
+msgid "Direct link"
+msgstr ""
+
+#: includes/Admin.php:225
+msgid "Edit"
+msgstr ""
+
+#: includes/Admin.php:225
+msgid "Copy tracking link"
+msgstr ""
+
+#: includes/Admin.php:227
+msgid "QR code"
+msgstr ""
+
+#: includes/Admin.php:228
+msgid "Duplicate"
+msgstr ""
+
+#: includes/Admin.php:229
+msgid "Disable short link"
+msgstr ""
+
+#: includes/Admin.php:229
+msgid "Enable short link"
+msgstr ""
+
+#: includes/Admin.php:230
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin.php:238
+msgid "No campaigns found. Generate your first tracking link to get started."
+msgstr ""
+
+#: includes/Admin.php:239
+msgid "Campaign pages"
+msgstr ""
+
+#: includes/Admin.php:241
+msgid "Ensure the short link is enabled and test a scan before printing."
+msgstr ""
+
+#: includes/Admin.php:241
+msgid "Close"
+msgstr ""
+
+#: includes/Admin.php:247
+msgid "Campaign settings"
+msgstr ""
+
+#: includes/Admin.php:250
+msgid "Default destination URL"
+msgstr ""
+
+#: includes/Admin.php:251
+msgid "Short-link prefix"
+msgstr ""
+
+#: includes/Admin.php:251
+msgid "Default: go. Choose an unused path. To protect printed links, this cannot change while any campaign has a short-link slug."
+msgstr ""
+
+#: includes/Admin.php:252
+msgid "Record aggregate redirect clicks locally"
+msgstr ""
+
+#: includes/Admin.php:252
+msgid "Campaign naming convention"
+msgstr ""
+
+#: includes/Admin.php:252
+msgid "lowercase_with_underscores"
+msgstr ""
+
+#: includes/Admin.php:252
+msgid "lowercase-with-hyphens"
+msgstr ""
+
+#: includes/Admin.php:252
+msgid "Applies when generating or editing a link. Saved links keep their identifiers until edited."
+msgstr ""
+
+#: includes/Admin.php:253
+msgid "QR code width and height (pixels)"
+msgstr ""
+
+#: includes/Admin.php:253
+msgid "128–2048 pixels. A four-module white margin is included."
+msgstr ""
+
+#: includes/Admin.php:254
+msgid "Daily click retention (days)"
+msgstr ""
+
+#: includes/Admin.php:254
+msgid "1–3650 days, including today. Old daily counts are removed daily; campaign records and lifetime totals remain. Use at least 30 days for complete monthly totals."
+msgstr ""
+
+#: includes/Admin.php:255
+msgid "Permanently remove plugin data when the plugin is deleted"
+msgstr ""
+
+#: includes/Admin.php:255
+msgid "Deactivation always keeps your data. Deleting plugin data also removes all branded redirects."
+msgstr ""
+
+#: includes/Admin.php:257
+msgid "Optional usage reporting"
+msgstr ""
+
+#: includes/Admin.php:257
+msgid "Help improve iPressed Campaigns by sharing usage statistics with iPressed Web"
+msgstr ""
+
+#: includes/Admin.php:257
+msgid "Off by default. Sends routine reports at most once a day, plus a report after a plugin upgrade. Extra upgrade reports and their retries are limited to once an hour. Reports contain a random installation ID, plugin/WordPress/PHP versions, number of saved links and short links, and whether local click counting is enabled. It never sends your website address, campaign content, visitor clicks, customer details or email address. Our hosting provider receives your server IP when a request connects. All features work without reporting."
+msgstr ""
+
+#: includes/Admin.php:257
+msgid "Untick and save to stop reports and request deletion. Failed deletions retry daily while active. Deactivation also stops reporting and attempts deletion; inactive records expire after 90 days. Reactivation does not opt you back in."
+msgstr ""
+
+#: includes/Admin.php:257
+msgid "Usage reporting privacy notice"
+msgstr ""
+
+#: includes/Admin.php:258
+msgid "Reporting is off. Remote deletion is pending and will be retried. Please leave reporting off until this completes."
+msgstr ""
+
+#: includes/Admin.php:259
+msgid "Last successful report (UTC):"
+msgstr ""
+
+#: includes/Admin.php:261
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin.php:262
+msgid "Giving marketing staff access"
+msgstr ""
+
+#: includes/Admin.php:262
+msgid "Administrators receive campaign access automatically. Grant the manage_ipressed_campaigns capability to another role using your preferred role editor or WP-CLI. Only administrators with manage_options can change these settings."
+msgstr ""
+
+#: includes/Admin.php:266
+msgid "Finding your campaign results"
+msgstr ""
+
+#: includes/Admin.php:266
+msgid "In Google Analytics 4, open Reports → Acquisition → Traffic acquisition. Choose Session campaign or Session source / medium as the table dimension. Report navigation can vary by property."
+msgstr ""
+
+#: includes/Admin.php:266
+msgid "Use your existing analytics setup to measure sessions, key events and WooCommerce purchases. This plugin adds tracking labels; your website must already have analytics and ecommerce tracking configured."
+msgstr ""
+
+#: includes/Admin.php:266
+msgid "Printed QR traffic uses the custom medium qr and may appear as Unassigned unless you create a custom channel group. Redirect clicks can include repeat visits and missed bots; they are not unique visitors."
+msgstr ""
+
+#: includes/Admin.php:266
+msgid "Google Analytics channel definitions"
+msgstr ""
+
+#: includes/Plugin.php:8
+msgid "Activate iPressed Campaigns separately on each site, rather than network activating it."
+msgstr ""
+
+#: includes/Redirector.php:18
+#: includes/Redirector.php:50
+msgid "This campaign link is unavailable."
+msgstr ""
+
+#: includes/Redirector.php:50
+msgid "Link unavailable"
+msgstr ""
+
+#: includes/Settings.php:21
+msgid "Choose a simple, unused short-link prefix such as go or visit."
+msgstr ""
+
+#: includes/Settings.php:26
+msgid "The default destination must be outside the chosen short-link prefix."
+msgstr ""
+
+#: includes/Settings.php:38
+msgid "That prefix is already used by website content. Choose another."
+msgstr ""
+
+#: includes/Settings.php:42
+msgid "The prefix cannot change while branded links exist, including disabled links. Remove their slugs first to avoid breaking published links."
+msgstr ""
+
+#: includes/Settings.php:48
+msgid "QR dimensions must be 128–2048 pixels and retention must be 1–3650 days."
+msgstr ""
+
+#: includes/Store.php:75
+msgid "That short-link slug is already used by a campaign or website content. Choose another."
+msgstr ""
+
+#: includes/Store.php:85
+msgid "The campaign could not be saved. Its short-link slug may have just been taken; choose another and try again."
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Facebook"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Instagram"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "TikTok"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "LinkedIn"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "YouTube"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Google"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Email newsletter"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "WhatsApp"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Printed flyer"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Printed poster"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Printed banner"
+msgstr ""
+
+#: includes/Url.php:7
+msgid "Business card"
+msgstr ""
+
+#: includes/Url.php:7
+#: includes/Url.php:10
+msgid "Other"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Organic post"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Paid advertisement"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Story"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Video"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Email"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Direct message"
+msgstr ""
+
+#: includes/Url.php:10
+msgid "Printed QR code"
+msgstr ""
+
+#: includes/Url.php:32
+msgid "Enter a full URL on this website, using the same domain and http/https as the homepage."
+msgstr ""
+
+#: includes/Url.php:38
+msgid "Choose a page within this website, outside the branded short-link path."
+msgstr ""
+
+#: includes/Url.php:41
+msgid "A short link cannot be used as a destination."
+msgstr ""
+
+#: includes/Url.php:86
+msgid "Enter a campaign name (up to 190 bytes), and choose a channel and promotion type."
+msgstr ""
+
+#: includes/Url.php:94
+msgid "Advanced values must be 190 bytes or fewer."
+msgstr ""
+
+#: includes/Url.php:98
+msgid "Use a campaign name that produces a URL identifier, or enter one in Advanced options."
+msgstr ""
+
+#: includes/Url.php:100
+msgid "Use up to 100 lowercase letters, numbers and single hyphens for the short-link slug."
+msgstr ""
